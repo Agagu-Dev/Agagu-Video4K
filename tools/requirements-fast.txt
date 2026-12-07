@@ -1,0 +1,4 @@
+# 快速放大（Real-ESRGAN）需要的套件。torch 另外從 PyTorch 的 CUDA 12.8 來源安裝（見 install.ps1）。
+numpy==2.5.4
+pillow==13.0.0
+imageio-ffmpeg==0.8.1

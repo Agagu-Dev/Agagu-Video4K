@@ -1,0 +1,19 @@
+# 安裝程式產生的（每台電腦自己裝）
+runtime/
+models/SEEDVR2/
+
+# Python
+__pycache__/
+*.pyc
+
+# 暫停用的旗標檔
+暫停
+
+# 個人檔案（不公開）
+個人筆記.md
+NextGenUp-NVIDIA.cmd
+fix-nextgenup-gpu.ps1
+
+# 處理結果
+*_修復_*.mp4
+*_enhanced_*
